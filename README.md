@@ -1,2 +1,1 @@
-# safa
-Private pages (passcode)
+Private pages (passcode).
