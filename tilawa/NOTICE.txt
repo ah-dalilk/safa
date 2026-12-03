@@ -1,0 +1,9 @@
+Recitation helper for Safa's «الجديد» — credits
+
+Tilawa (https://tilawa.dev, https://github.com/yazinsai/tilawa) by yazinsai.
+  Code (@tilawa/core 2.1.0): MIT License.
+  Model tilawa-v2-lite-c16-l128-int8 v1: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+  Training data and full notices: https://github.com/yazinsai/tilawa/blob/main/NOTICE.md
+Quran text in the reference: Tanzil Quran Text (Uthmani), Copyright (C) 2007-2025 Tanzil Project, CC BY 3.0, https://tanzil.net
+  — used verbatim, not modified. Page/ayah metadata: Tanzil Quran Metadata v1.0, CC BY 3.0, https://tanzil.net
+ONNX Runtime Web 1.31.1: MIT License, Copyright (c) Microsoft Corporation.
